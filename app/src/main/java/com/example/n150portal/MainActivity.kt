@@ -27,10 +27,7 @@ class MainActivity : Activity() {
                 request: WebResourceRequest,
                 error: WebResourceError
             ) {
-                if (request.isForMainFrame &&
-                    error.errorCode == WebViewClient.ERROR_CACHE_MISS &&
-                    !retried
-                ) {
+                if (request.isForMainFrame && !retried) {
                     retried = true
                     view.settings.cacheMode = WebSettings.LOAD_NO_CACHE
                     view.loadUrl(URL)

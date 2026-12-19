@@ -39,6 +39,6 @@ jobs:
       - name: Publish APK to release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: portal-v3
+          tag_name: portal-v4
           name: N150 Portal v1.1 (cache fix)
           files: app/build/outputs/apk/debug/app-debug.apk
